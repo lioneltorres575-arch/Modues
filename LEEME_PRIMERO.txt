@@ -1,0 +1,5 @@
+1) Extrae ModeusChat_Android_Builder.zip.
+2) Conserva src/ModeusChat.java como codigo base.
+3) Para compilar JAR necesitas JDK + Java ME SDK/WTK; COMPILAR.py automatiza la compilacion si el SDK esta configurado.
+4) Python en Android no sustituye el SDK Java ME.
+5) El chat online aun requiere integrar el cliente en la interfaz y publicar el servidor.
